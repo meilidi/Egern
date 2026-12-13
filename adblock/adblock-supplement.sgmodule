@@ -1,0 +1,28 @@
+#!name=去广告补充
+#!desc=补充拦截规则集漏掉的常见广告 SDK 域名（穿山甲/优量汇/快手/百度/京东/美团等）
+#!author=Lai
+#!category=去广告
+
+[Rule]
+# 穿山甲（字节）
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,snssdk.com,REJECT
+# 优量汇（腾讯）
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,gdtimg.com,REJECT
+DOMAIN-SUFFIX,e.qq.com,REJECT
+# 快手
+DOMAIN-SUFFIX,adkwai.com,REJECT
+DOMAIN-SUFFIX,kuaishouzt.com,REJECT
+# 百度
+DOMAIN-SUFFIX,mobads.baidu.com,REJECT
+DOMAIN-SUFFIX,cpro.baidu.com,REJECT
+DOMAIN-SUFFIX,pos.baidu.com,REJECT
+DOMAIN-SUFFIX,union.baidu.com,REJECT
+# 其他常见
+DOMAIN-SUFFIX,ads.service.kugou.com,REJECT
+DOMAIN-SUFFIX,adservice.sigmob.cn,REJECT
+DOMAIN-SUFFIX,sigmob.cn,REJECT
+DOMAIN-SUFFIX,mediav.com,REJECT
+DOMAIN-SUFFIX,admaster.com.cn,REJECT
