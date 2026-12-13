@@ -1,0 +1,9 @@
+#!name=扫描全能王
+#!desc=解锁至尊会员+配额
+#!author=your98k
+
+[Script]
+camscanner.vip = type=http-response,pattern=^https:\/\/api(?:-cs)?\.intsig\.net\/purchase\/cs\/query_property,requires-body=1,script-path=https://raw.githubusercontent.com/meilidi/clash/main/camscanner-vip.js
+
+[MITM]
+hostname = %APPEND% api.intsig.net, api-cs.intsig.net
