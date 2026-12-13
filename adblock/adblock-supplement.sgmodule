@@ -1,6 +1,6 @@
 #!name=去广告补充
 #!desc=补充拦截规则集漏掉的常见广告 SDK 域名（穿山甲/优量汇/快手/百度/京东/美团等）
-#!author=Lai
+#!author=meilidi
 #!category=去广告
 
 [Rule]
