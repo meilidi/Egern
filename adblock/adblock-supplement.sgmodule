@@ -1,5 +1,5 @@
 #!name=去广告补充
-#!desc=补充拦截规则集漏掉的常见广告 SDK 域名（穿山甲/优量汇/快手/百度/京东/美团等）
+#!desc=补充拦截规则集漏掉的常见广告 SDK 域名（穿山甲/优量汇/快手/百度等）
 #!author=meilidi
 #!category=去广告
 
@@ -7,7 +7,7 @@
 # 穿山甲（字节）
 DOMAIN-SUFFIX,pangle.io,REJECT
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
-DOMAIN-SUFFIX,snssdk.com,REJECT
+DOMAIN-SUFFIX,pangolin.snssdk.com,REJECT
 # 优量汇（腾讯）
 DOMAIN-SUFFIX,gdt.qq.com,REJECT
 DOMAIN-SUFFIX,gdtimg.com,REJECT
